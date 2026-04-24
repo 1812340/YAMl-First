@@ -1,0 +1,20 @@
+name: waqas
+age: 23
+server:
+  name: "waqas"
+  capasity: 100
+list:
+  - list1
+  - list2
+  - list3
+testing: |
+  this is a test
+  for multi line string 
+  in yaml
+list_of_object: 
+  - server1:
+      name: "EC2"
+      volume: 8GB
+  - server2:
+      name: "RDS"
+      volume: 20GB
